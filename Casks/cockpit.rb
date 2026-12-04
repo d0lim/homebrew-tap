@@ -1,23 +1,23 @@
 cask "cockpit" do
-  version "0.9.2"
+  version "0.10.0"
 
   on_macos do
     on_arm do
-      sha256 "8e4bb163e6e95c436aeddf2885f33d29a15f039c219cd106cff3d69505f21de4"
+      sha256 "0014925e3dbe5acbd4cb3307ac060110814e2baa4e533d400cc611695b10ecbd"
       url "https://github.com/d0lim/cockpit/releases/download/v#{version}/cockpit_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "1838ad1b47e3cde1467fc8729af48c05d6c8609c770bd4bb232da4e6379bee4c"
+      sha256 "1e2a59c37e7c66c441980ae2cdc01cac320b374baa3b6fafebc3a26c754bcb37"
       url "https://github.com/d0lim/cockpit/releases/download/v#{version}/cockpit_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "05386dddd630ea6bcc91389e9bb5511f3e30f52eeab98d9f0d3b0ac0c6cb1186"
+      sha256 "db2154c4f36254cacfa51d2b70400a6fdd86c5a060d347adde7211e36e83cc0f"
       url "https://github.com/d0lim/cockpit/releases/download/v#{version}/cockpit_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "83ff143b2c7ec98c77b7ed59bf7b71f74d635214f5e4c9f9a71272fc7d9bafec"
+      sha256 "f01074617dc3bc8c5794973c0f9d8751eea5481faa863188f142cff5b682bbd7"
       url "https://github.com/d0lim/cockpit/releases/download/v#{version}/cockpit_#{version}_linux_amd64.tar.gz"
     end
   end
